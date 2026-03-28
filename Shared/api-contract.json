@@ -1,0 +1,59 @@
+{
+  "service": "mirror-move-xp-engine",
+  "version": "0.1.0",
+  "baseUrl": "http://127.0.0.1:8765",
+  "endpoints": [
+    {
+      "path": "/health",
+      "method": "GET",
+      "response": {
+        "status": "ok"
+      }
+    },
+    {
+      "path": "/analyze",
+      "method": "POST",
+      "request": {
+        "screenshot_path": "string",
+        "tileset_path": "string",
+        "project_name": "string",
+        "top_k": "number",
+        "autotiles_dir": "string",
+        "tilesets_rxdata_path": "string",
+        "tileset_id_for_autotiles": "number",
+        "autotile_basenames": "string[]",
+        "screenshot_tile_px": "number",
+        "grid_offset_x": "number",
+        "grid_offset_y": "number",
+        "map_width_tiles": "number",
+        "map_height_tiles": "number",
+        "tileset_metadata_path": "string",
+        "use_clip": "boolean",
+        "terrain_priors_path": "string"
+      },
+      "response": {
+        "job_id": "string",
+        "result": "AnalysisResult"
+      }
+    },
+    {
+      "path": "/jobs/{job_id}",
+      "method": "GET",
+      "response": "JobStatus"
+    },
+    {
+      "path": "/export",
+      "method": "POST",
+      "request": {
+        "job_id": "string",
+        "output_dir": "string",
+        "map_id": "number",
+        "ruby_executable": "string"
+      },
+      "response": {
+        "output_path": "string",
+        "serializer": "python_rxdata | ruby | json_fallback"
+      }
+    }
+  ]
+}

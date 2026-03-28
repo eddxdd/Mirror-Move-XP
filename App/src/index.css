@@ -1,0 +1,50 @@
+:root {
+  /* Mirror Move XP — blush / dusty rose palette */
+  --mm-bg-deep:     #ECEBE8;                   /* eggshell — page background */
+  --mm-surface:     #F5E2E3;                   /* light blush — panel surface */
+  --mm-rose-mid:    #ECCBC9;                   /* warm rose — elevated / hover */
+  --mm-accent:      #D0A0A3;                   /* medium rose — primary accent */
+  --mm-accent-dark: #b87c80;                   /* deeper rose — gradient bottom */
+  --mm-paper:       #3d2525;                   /* dark rose-brown — primary text */
+  --mm-paper-muted: rgba(61, 37, 37, 0.60);
+  --mm-error:       #a33545;
+  --mm-success:     #2a7a58;
+  /* Legacy aliases referenced throughout App.css */
+  --mm-black:   var(--mm-bg-deep);
+  --mm-charcoal: var(--mm-surface);
+  --mm-orange:  var(--mm-accent);
+  --mm-russet:  var(--mm-accent-dark);
+  --mm-red:     var(--mm-error);
+
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: var(--mm-paper);
+  background-color: var(--mm-bg-deep);
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(
+    165deg,
+    #ECEBE8 0%,
+    #F5E2E3 55%,
+    #ECCBC9 100%
+  );
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+code {
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 0.92em;
+}

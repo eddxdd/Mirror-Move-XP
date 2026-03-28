@@ -1,0 +1,31 @@
+# Dependencies & build output
+App/node_modules/
+App/dist/
+App/src-tauri/target/
+
+# Python
+Engine/**/__pycache__/
+Engine/**/*.py[cod]
+Engine/.venv/
+Engine/venv/
+*.egg-info/
+
+# Env & secrets
+.env
+.env.*
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.suo
+
+# Logs & temp
+*.log
+npm-debug.log*
+
+# Local project / game data (do not publish copyrighted tilesets or personal exports)
+Exports/
+Graphics/
+*.exe
