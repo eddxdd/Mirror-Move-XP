@@ -1,6 +1,6 @@
 # Mirror Move XP
 
-**Repository:** [github.com/eddxdd/Mirror-Move-XP](https://github.com/eddxdd/Mirror-Move-XP)
+*Author note: this is still rough—expect gaps, bugs, and missing polish before it works smoothly end-to-end.*
 
 Desktop helper for **RPG Maker XP** (and workflows like **Pokémon Essentials**): turn a **screenshot** of a map plus your **tileset** (and optional autotiles) into **three tile layers** you can export and open in the editor.
 
